@@ -1,1 +1,25 @@
+ HEAD
 Message from main branch
+               MMM.           .MMM
+               MMMMMMMMMMMMMMMMMMM
+               MMMMMMMMMMMMMMMMMMM      __
+              MMMMMMMMMMMMMMMMMMMMM    |                     |
+             MMMMMMMMMMMMMMMMMMMMMMM   | Speak like a human. |
+            MMMMMMMMMMMMMMMMMMMMMMMM   |   __|
+            MMMM::- -:::::::- -::MMMM    |/
+             MM~:~ 00~:::::~ 00~:~MM
+        .. MMMMM::.00:::+:::.00::MMMMM ..
+              .MM::::: .. :::::MM.
+                 MMMM;:::::;MMMM
+          -MM        MMMMMMM
+          ^  M+     MMMMMMMMM
+              MMMMMMM MM MM MM
+                   MM MM MM MM
+                   MM MM MM MM
+                .MM~MM~MM~MM.
+             ~~MM:~MM~MM~:MM~~
+            ~~==~==~==~==~~
+             ~~==~==~==~==~~
+                 :~==~==~==~==~~
+Message from feature branch
+ feature-greeting
